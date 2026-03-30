@@ -1,0 +1,36 @@
+# Awesome Crochet [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated list of awesome crochet related resources.
+
+
+## How to Use This List
+
+### Sections
+
+- [Section](#section)
+- [Another Section](#another-section)
+
+### Symbols
+
+- 🔑: An account is required to use this resource.
+- 🆓: Free to use.
+- 💰: This resource is paid.
+- 💰🆓: Freemium (free with paid features).
+- ⚠️: This resource may have some issues (e.g. outdated, not well maintained, etc.). Use with caution.
+- 🌐: Website.
+- 🍎: iOS app.
+- 🤖: Android app.
+
+## Resources
+
+### Patterns
+
+- [Ribblr](https://ribblr.com) - A platform for sharing crochet, knitting, and sewing patterns. Free to use. Some patterns are free, while others are paid. Ribblr also offers the option for you to [open your own shop](https://ribblr.com/help/general-getting-started-can-i-sell-my-patterns-on-ribblr-how-can-i-open-a-shop/) and sell your patterns. <sup>🌐 🍎 🤖 💰🆓 🔑</sup>
+
+### Miscellaneous
+
+- [Yarnspirations](https://www.yarnspirations.com) - A website that offers patterns, yarn, and other supplies for crochet, knitting, crafting, sewing, quilting, or embroidery project. <sup>🌐 💰🆓</sup>
+
+## Contributing
+
+Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first.

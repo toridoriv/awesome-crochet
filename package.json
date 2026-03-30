@@ -1,0 +1,24 @@
+{
+  "name": "awesome-crochet",
+  "version": "0.1.0",
+  "description": "A curated list of awesome crochet related resources.",
+  "keywords": [
+    "awesome-list",
+    "crochet"
+  ],
+  "homepage": "https://github.com/toridoriv/awesome-crochet#readme",
+  "bugs": {
+    "url": "https://github.com/toridoriv/awesome-crochet/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toridoriv/awesome-crochet.git"
+  },
+  "license": "GPL-3.0-or-later",
+  "author": "Victoria Rodriguez <vrodriguezfe@icloud.com>",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
