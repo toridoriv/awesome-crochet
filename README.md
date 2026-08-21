@@ -26,6 +26,7 @@
 ### Patterns
 
 - [Ribblr](https://ribblr.com) - A platform for sharing crochet, knitting, and sewing patterns. Free to use. Some patterns are free, while others are paid. Ribblr also offers the option for you to [open your own shop](https://ribblr.com/help/general-getting-started-can-i-sell-my-patterns-on-ribblr-how-can-i-open-a-shop/) and sell your patterns. <sup>🌐 🍎 🤖 💰🆓 🔑</sup>
+- [Image to Crochet Pattern](https://imagetocrochetpattern.com) - Free tool that converts images into crochet patterns. <sup>🌐 🆓</sup>
 
 ### Miscellaneous
 
