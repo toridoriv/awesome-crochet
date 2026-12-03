@@ -19,6 +19,7 @@
 - 🌐: Website.
 - 🍎: iOS app.
 - 🤖: Android app.
+- 🔌: Provides a public API.
 
 ## Resources
 
