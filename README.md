@@ -2,14 +2,19 @@
 
 > A curated list of awesome crochet related resources.
 
-## How to Use This List
+## Contents <!-- omit in toc -->
 
-### Sections
+- [How to use this list?](#how-to-use-this-list)
+  - [System of symbols](#system-of-symbols)
+- [Resources](#resources)
+  - [💬 Communities](#-communities)
+  - [📚 Patterns](#-patterns)
+  - [🌀 Miscellaneous](#-miscellaneous)
+- [Contributing](#contributing)
 
-- [Section](#section)
-- [Another Section](#another-section)
+## How to use this list?
 
-### Symbols
+### System of symbols
 
 - 🔑: An account is required to use this resource.
 - 🆓: Free to use.
@@ -23,12 +28,14 @@
 
 ## Resources
 
-### Patterns
+### 💬 Communities
+
+### 📚 Patterns
 
 - [Hobbii](https://hobbii.com) - An online yarn store with a massive library of free and paid crochet patterns. <sup>🌐 🍎 🤖 💰🆓</sup>
 - [Ribblr](https://ribblr.com) - A platform for sharing crochet, knitting, and sewing patterns. Free to use. Some patterns are free, while others are paid. Ribblr also offers the option for you to [open your own shop](https://ribblr.com/help/general-getting-started-can-i-sell-my-patterns-on-ribblr-how-can-i-open-a-shop/) and sell your patterns. <sup>🌐 🍎 🤖 💰🆓 🔑</sup>
 
-### Miscellaneous
+### 🌀 Miscellaneous
 
 - [Ravelry](https://www.ravelry.com) - Community, patterns database, and a useful notebook planner associated with your account. Free and paid patterns, all other features are free. <sup>🌐 💰🆓 🔌</sup>
 - [Yarnspirations](https://www.yarnspirations.com) - A website that offers patterns, yarn, and other supplies for crochet, knitting, crafting, sewing, quilting, or embroidery project. <sup>🌐 💰🆓</sup>
