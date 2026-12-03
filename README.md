@@ -2,7 +2,6 @@
 
 > A curated list of awesome crochet related resources.
 
-
 ## How to Use This List
 
 ### Sections
