@@ -30,6 +30,7 @@
 
 ### Miscellaneous
 
+- [Ravelry](https://www.ravelry.com) - Community, patterns database, and a useful notebook planner associated with your account. Free and paid patterns, all other features are free. <sup>🌐 💰🆓 🔌</sup>
 - [Yarnspirations](https://www.yarnspirations.com) - A website that offers patterns, yarn, and other supplies for crochet, knitting, crafting, sewing, quilting, or embroidery project. <sup>🌐 💰🆓</sup>
 
 ## Contributing
