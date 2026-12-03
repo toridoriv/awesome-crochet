@@ -30,6 +30,9 @@
 
 ### 💬 Communities
 
+- [r/crochet](https://www.reddit.com/r/crochet/) - _~2.0M members._ Sharing works in progress, discuss ideas, support. AI content or promotion is not allowed. Personal promotion is allowed in specific days.
+- [r/crocheting](https://www.reddit.com/r/crocheting/) - _~120K members._ Sharing works in progress, finished projects, asking for help, and more. Selling patterns, and promoting AI content is not allowed.
+
 ### 📚 Patterns
 
 - [Hobbii](https://hobbii.com) - An online yarn store with a massive library of free and paid crochet patterns. <sup>🌐 🍎 🤖 💰🆓</sup>
