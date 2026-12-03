@@ -24,6 +24,7 @@
 
 ### Patterns
 
+- [Hobbii](https://hobbii.com) - An online yarn store with a massive library of free and paid crochet patterns. <sup>🌐 🍎 🤖 💰🆓</sup>
 - [Ribblr](https://ribblr.com) - A platform for sharing crochet, knitting, and sewing patterns. Free to use. Some patterns are free, while others are paid. Ribblr also offers the option for you to [open your own shop](https://ribblr.com/help/general-getting-started-can-i-sell-my-patterns-on-ribblr-how-can-i-open-a-shop/) and sell your patterns. <sup>🌐 🍎 🤖 💰🆓 🔑</sup>
 
 ### Miscellaneous
