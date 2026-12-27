@@ -40,6 +40,7 @@
 
 ### 🌀 Miscellaneous
 
+- [Cross Stitch Tracker & Counter](https://play.google.com/store/apps/details?id=com.play3rs.crossstitch&referrer=utm_source%3Dgithub%26utm_medium%3Dawesome-crochet) - Large row and stitch counter with several projects, row goals, undo and a counter lock. Counting works offline without an account. Made for cross stitch, also has a crochet project type. Free with ads, optional Pro. <sup>🤖 💰🆓</sup>
 - [Ravelry](https://www.ravelry.com) - Community, patterns database, and a useful notebook planner associated with your account. Free and paid patterns, all other features are free. <sup>🌐 💰🆓 🔌</sup>
 - [Yarnspirations](https://www.yarnspirations.com) - A website that offers patterns, yarn, and other supplies for crochet, knitting, crafting, sewing, quilting, or embroidery project. <sup>🌐 💰🆓</sup>
 
