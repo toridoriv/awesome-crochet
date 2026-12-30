@@ -43,6 +43,8 @@
 - [Ravelry](https://www.ravelry.com) - Community, patterns database, and a useful notebook planner associated with your account. Free and paid patterns, all other features are free. <sup>🌐 💰🆓 🔌</sup>
 - [Yarnspirations](https://www.yarnspirations.com) - A website that offers patterns, yarn, and other supplies for crochet, knitting, crafting, sewing, quilting, or embroidery project. <sup>🌐 💰🆓</sup>
 
+- [PixelStitchLab](https://pixelstitchlab.com/crochet-pattern-maker/) - Free zero-upload browser pattern studio for crochet (SC, C2C, Tunisian, overlay/inset mosaic, filet, tapestry) with US/UK written row instructions and PDF/SVG/PNG/OXS exports. <sup>🌐 🆓</sup>
+
 ## Contributing
 
 Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first.
